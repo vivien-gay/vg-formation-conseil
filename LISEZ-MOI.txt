@@ -1,0 +1,22 @@
+VG FORMATION & CONSEIL — SITE VITRINE
+
+Fichiers :
+- index.html : contenu de la page
+- style.css : mise en forme responsive
+- script.js : menu mobile et formulaire de contact
+- logo.png : identité visuelle
+
+AVANT PUBLICATION
+1. Le numéro de téléphone et l’adresse e-mail ne sont pas affichés sur le site. Les visiteurs sont invités à utiliser exclusivement le formulaire de contact. Le SIRET communiqué figure dans les mentions légales.
+2. Compléter impérativement l’adresse professionnelle dans les mentions légales avant publication.
+3. Vérifier les textes et prestations proposés avant diffusion.
+4. Ne pas revendiquer une déclaration d’activité d’organisme de formation ou Qualiopi si ces démarches ne sont pas réalisées.
+
+HÉBERGEMENT GRATUIT CONSEILLÉ : GITHUB PAGES
+1. Créer un compte gratuit sur https://github.com
+2. Créer un dépôt public nommé vg-formation-conseil (ou un autre nom).
+3. Téléverser les quatre fichiers du dossier (index.html, style.css, script.js, logo.png) à la racine du dépôt.
+4. Dans Settings > Pages, choisir Deploy from a branch, sélectionner main et / (root), puis Save.
+5. GitHub publiera le site à une adresse du type https://VOTRE-PSEUDO.github.io/vg-formation-conseil/.
+
+GitHub Pages héberge gratuitement un site statique. Le nom de domaine personnalisé est facultatif et généralement payant. Le formulaire transmet les demandes via FormSubmit (https://formsubmit.co). Lors du premier envoi, FormSubmit adresse un e-mail d’activation à la boîte de réception du propriétaire : cette activation doit être validée avant que les demandes puissent être reçues. L’adresse de destination n’est pas affichée dans le contenu visible du site, mais elle reste présente dans le code technique nécessaire au fonctionnement du formulaire.
