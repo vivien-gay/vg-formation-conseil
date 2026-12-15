@@ -52,7 +52,7 @@ contactForm.addEventListener('submit', async event => {
       throw new Error('Réponse du service de formulaire illisible.');
     }
 
-    if (!response.ok || result.success === false || result.success === 'false') {
+    if (!response.ok || (result.success !== true && result.success !== 'true')) {
       throw new Error(result.message || 'Le service de formulaire a refusé la demande.');
     }
 
